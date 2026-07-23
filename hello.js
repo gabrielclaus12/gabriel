@@ -1,0 +1,1 @@
+console.log("halo dari x RPL 6");
